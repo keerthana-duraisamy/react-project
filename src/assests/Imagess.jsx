@@ -1,0 +1,1 @@
+export const  course="https://ik.imagekit.io/keerthi777/mern%2025/mahindra-xuv700.jpeg"
